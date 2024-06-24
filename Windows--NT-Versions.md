@@ -7,16 +7,7 @@ https://www.gaijin.at/en/infos/windows-version-numbers
 | Windows NT 3.1, Service Pack 3                        | 3.10    | 528           |              | 1994-10-05   |
 | Windows NT 3.5                                        | 3.50    | 807           |              | 1994-09-21   |
 | Windows NT 3.51                                       | 3.51    | 1057          |              | 1995-05-30   |
-| Windows 95                                            | 4.00    | 950           |              | 1995-08-24   |
-| Windows 95 OEM Service Release 1                      | 4.00    | 950 A         |              | 1996-02-14   |
-| Windows 95 OEM Service Release 2                      | 4.00    | 950 B         |              | 1996-08-24   |
-| Windows 95 OEM Service Release 2.1                    | 4.00    | 950 B         |              | 1997-08-27   |
-| Windows 95 OEM Service Release 2.5                    | 4.00    | 950 C         |              | 1997-11-26   |
-| Windows NT 4.0                                        | 4.0     | 1381          |              | 1996-08-24   |
-| Windows 98                                            | 4.10    | 1998          |              | 1998-05-15   |
-| Windows 98 Second Edition (SE)                        | 4.10    | 2222          |              | 1999-05-05   |
 | Windows 2000                                          | 5.0     | 2195          |              | 2000-02-17   |
-| Windows Me                                            | 4.90    | 3000          |              | 2000-09-14   |
 | Windows XP                                            | 5.1     | 2600          | 0x0000       | 2001-10-25   |
 | Windows XP, Service Pack 1                            | 5.1     | 2600          | 0x0100       | 2002-09-09   |
 | Windows XP, Service Pack 2                            | 5.1     | 2600          | 0x0200       | 2004-08-25   |
