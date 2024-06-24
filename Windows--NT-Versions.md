@@ -22,16 +22,16 @@ https://www.gaijin.at/en/infos/windows-version-numbers
 | Windows Server 2003 R2                                | 5.2     | 3790          | 0x0100       | 2005-12-06   |
 | Windows Server 2003, Service Pack 2                   | 5.2     | 3790          | 0x0200       | 2007-03-13   |
 | Windows Home Server                                   | 5.2     | 4500          |              | 2007-11-04   |
-| Windows Vista                                         | 6.0     | 6000          |              | 2007-01-30   |
-| Windows Vista, Service Pack 1                         | 6.0     | 6001          |              | 2008-02-04   |
-| Windows Server 2008                                   | 6.0     | 6001          |              | 2008-02-27   |
-| Windows Vista, Service Pack 2                         | 6.0     | 6002          |              | 2009-05-26   |
-| Windows Server 2008, Service Pack 2                   | 6.0     | 6002          |              | 2009-05-26   |
-| Windows Server 2008, Service Pack 2, Rollup KB4489887 | 6.0     | 6003          |              | 2019-03-19   |
-| Windows 7                                             | 6.1     | 7600          |              | 2009-10-22   |
-| Windows Server 2008 R2                                | 6.1     | 7600          |              | 2009-10-22   |
-| Windows 7, Service Pack 1                             | 6.1     | 7601          |              | 2011-02-22   |
-| Windows Server 2008 R2, Service Pack 1                | 6.1     | 7601          |              | 2011-02-22   |
+| Windows Vista                                         | 6.0     | 6000          | 0x0000       | 2007-01-30   |
+| Windows Vista, Service Pack 1                         | 6.0     | 6001          | 0x0100       | 2008-02-04   |
+| Windows Server 2008                                   | 6.0     | 6001          | 0x0100       | 2008-02-27   |
+| Windows Vista, Service Pack 2                         | 6.0     | 6002          | 0x0200       | 2009-05-26   |
+| Windows Server 2008, Service Pack 2                   | 6.0     | 6002          | 0x0200       | 2009-05-26   |
+| Windows Server 2008, Service Pack 2, Rollup KB4489887 | 6.0     | 6003          | 0x0200       | 2019-03-19   |
+| Windows 7                                             | 6.1     | 7600          | 0x0000       | 2009-10-22   |
+| Windows Server 2008 R2                                | 6.1     | 7600          | 0x0000       | 2009-10-22   |
+| Windows 7, Service Pack 1                             | 6.1     | 7601          | 0x0100       | 2011-02-22   |
+| Windows Server 2008 R2, Service Pack 1                | 6.1     | 7601          | 0x0100       | 2011-02-22   |
 | Windows Home Server 2011                              | 6.1     | 8400          |              | 2011-04-06   |
 | Windows Server 2012                                   | 6.2     | 9200          |              | 2012-09-04   |
 | Windows 8                                             | 6.2     | 9200          |              | 2012-10-26   |
