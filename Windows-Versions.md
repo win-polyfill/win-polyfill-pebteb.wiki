@@ -1,5 +1,3 @@
-https://www.geoffchappell.com/studies/windows/win32/ntdll/history/index.htm?ta=11&tx=9,10,21
-
 https://www.gaijin.at/en/infos/windows-version-numbers
 
 
