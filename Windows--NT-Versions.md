@@ -27,6 +27,7 @@ https://www.gaijin.at/en/infos/windows-version-numbers
 | Windows Server 2008                                   | 6.0     | 6001          |              | 2008-02-27   |
 | Windows Vista, Service Pack 2                         | 6.0     | 6002          |              | 2009-05-26   |
 | Windows Server 2008, Service Pack 2                   | 6.0     | 6002          |              | 2009-05-26   |
+| Windows Server 2008, Service Pack 2, Rollup KB4489887 | 6.0     | 6003          |              | 2019-03-19   |
 | Windows 7                                             | 6.1     | 7600          |              | 2009-10-22   |
 | Windows Server 2008 R2                                | 6.1     | 7600          |              | 2009-10-22   |
 | Windows 7, Service Pack 1                             | 6.1     | 7601          |              | 2011-02-22   |
@@ -45,7 +46,6 @@ https://www.gaijin.at/en/infos/windows-version-numbers
 | Windows 10, Version 1803                              | 10.0    | 17134         |              | 2018-04-30   |
 | Windows Server 2019, Version 1809                     | 10.0    | 17763         |              | 2018-11-13   |
 | Windows 10, Version 1809                              | 10.0    | 17763         |              | 2018-11-13   |
-| Windows Server 2008, Service Pack 2, Rollup KB4489887 | 6.0     | 6003          |              | 2019-03-19   |
 | Windows 10, Version 1903                              | 10.0    | 18362         |              | 2019-05-21   |
 | Windows 10, Version 1909                              | 10.0    | 18363         |              | 2019-11-12   |
 | Windows Server, Version 1909                          | 10.0    | 18363         |              | 2019-11-12   |
