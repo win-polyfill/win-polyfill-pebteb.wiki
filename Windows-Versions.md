@@ -17,14 +17,14 @@ https://www.gaijin.at/en/infos/windows-version-numbers
 | Windows 98 Second Edition (SE)                        | 4.10    | 2222          |              | 1999-05-05   |
 | Windows 2000                                          | 5.0     | 2195          |              | 2000-02-17   |
 | Windows Me                                            | 4.90    | 3000          |              | 2000-09-14   |
-| Windows XP                                            | 5.1     | 2600          | 0x0          | 2001-10-25   |
-| Windows XP, Service Pack 1                            | 5.1     | 2600          | 0x100        | 2002-09-09   |
-| Windows XP, Service Pack 2                            | 5.1     | 2600          | 0x200        | 2004-08-25   |
-| Windows XP, Service Pack 3                            | 5.1     | 2600          | 0x300        | 2008-04-21   |
-| Windows Server 2003                                   | 5.2     | 3790          | 0x0          | 2003-04-24   |
-| Windows Server 2003, Service Pack 1                   | 5.2     | 3790          | 0x100        | 2005-03-30   |
-| Windows Server 2003 R2                                | 5.2     | 3790          | 0x100        | 2005-12-06   |
-| Windows Server 2003, Service Pack 2                   | 5.2     | 3790          | 0x200        | 2007-03-13   |
+| Windows XP                                            | 5.1     | 2600          | 0x0000       | 2001-10-25   |
+| Windows XP, Service Pack 1                            | 5.1     | 2600          | 0x0100       | 2002-09-09   |
+| Windows XP, Service Pack 2                            | 5.1     | 2600          | 0x0200       | 2004-08-25   |
+| Windows XP, Service Pack 3                            | 5.1     | 2600          | 0x0300       | 2008-04-21   |
+| Windows Server 2003                                   | 5.2     | 3790          | 0x0000       | 2003-04-24   |
+| Windows Server 2003, Service Pack 1                   | 5.2     | 3790          | 0x0100       | 2005-03-30   |
+| Windows Server 2003 R2                                | 5.2     | 3790          | 0x0100       | 2005-12-06   |
+| Windows Server 2003, Service Pack 2                   | 5.2     | 3790          | 0x0200       | 2007-03-13   |
 | Windows Home Server                                   | 5.2     | 4500          |              | 2007-11-04   |
 | Windows Vista                                         | 6.0     | 6000          |              | 2007-01-30   |
 | Windows Vista, Service Pack 1                         | 6.0     | 6001          |              | 2008-02-04   |
