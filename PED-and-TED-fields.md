@@ -1,3 +1,8 @@
+This is for
+* TLS
+* FLS
+* Futex(WaitOnAddress,WakeByAddressSingle)
+
 目前只考虑 <10.0 的情况
 
 * PEB < Win 10.0.0 (x86/x64)
