@@ -10,6 +10,6 @@
   * 6.1-6.3尾部是0x0FE4+4
 
 * TEB < Win 10.0.0 (x64)
-  * TEB 使用offset 0x1FF8;
+  * TEB 使用offset 0x1FF0;
   * 还有一段时间才能满两个Page
 
