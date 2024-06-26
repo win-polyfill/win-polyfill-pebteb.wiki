@@ -1,9 +1,9 @@
 ## 使用说明
-   静态DLL链接至win-polyfill-override-dll.obj
-   静态EXE链接至win-polyfill-override-exe.obj
-   动态EXE链接至win-polyfill-override.obj
-   动态DLL当修正TLS(thread_local)时链接至win-polyfill-override-dll.obj
-   动态DLL无需修TLS(thread_local)时链接至win-polyfill-override.obj(也可以链接至win-polyfill-override-dll.obj)
+* 静态DLL链接至win-polyfill-override-dll.obj
+* 静态EXE链接至win-polyfill-override-exe.obj
+* 动态EXE链接至win-polyfill-override.obj
+* 动态DLL当修正TLS(thread_local)时链接至win-polyfill-override-dll.obj
+* 动态DLL无需修TLS(thread_local)时链接至win-polyfill-override.obj(也可以链接至win-polyfill-override-dll.obj)
 
 ## 实现 thread_local
 直接在DLL里面通过win-polyfill-override-dll.cpp 实现，这样win-polyfill.dll不需要暴露额外的API
