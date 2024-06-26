@@ -1,7 +1,7 @@
 ## 使用说明
 * 静态DLL链接至win-polyfill-override-dll.obj
 * 静态EXE链接至win-polyfill-override-exe.obj
-* 动态EXE链接至win-polyfill-override.obj
+* 动态EXE链接至win-polyfill-override-exe.obj
 * 动态DLL当修正TLS(thread_local)时链接至win-polyfill-override-dll.obj
 * 动态DLL无需修TLS(thread_local)时链接至win-polyfill-override.obj(也可以链接至win-polyfill-override-dll.obj)
 
