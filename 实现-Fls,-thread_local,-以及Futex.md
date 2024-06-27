@@ -1,16 +1,17 @@
-## 使用说明
+## 使用说明 done
 * 静态DLL链接至win-polyfill-override-dll.obj
 * 动态DLL链接至win-polyfill-override-dll.obj
 * 静态EXE链接至win-polyfill-override-exe.obj
 * 动态EXE链接至win-polyfill-override-exe.obj
 
-## 实现 thread_local
+## 实现 thread_local done
 直接在DLL里面通过win-polyfill-override-dll.cpp 实现，这样win-polyfill.dll不需要暴露额外的API
 ## Fls
 Fls 的实现只需在调用的时候响应就够了。无需依赖 thread_local 的分配，直接使用TEB实现，毕竟TEB比thread_local早出现
 Win Vista以及以上可以借助操作系统提供的FlsAlloc来实现Fls Cakkback调用，这样确保位置比较早，与原始FlsCallback一致
 XP 可以接用 exe 的 TLS-Callback(加载win-polyfill-tls.dll)来实现Fls Callback调用。
 win-polyfill-tls.dll 非常小，
+TODO: 内存加载还有些问题
 
 ## Futex(WaitOnAddress,WakeByAddressSingle)
 直接使用PEB实现，确保全局共享
@@ -30,6 +31,8 @@ win-polyfill-tls.dll 非常小，
 
 * TEB > Win 10.0.0 (x86)
   * TEB 使用 ThreadLocalStoragePointer[0]
+  TODO: 这个是错误的
+
 
 * TEB any version (x64)
   * TEB 使用offset 0x1FF0;
