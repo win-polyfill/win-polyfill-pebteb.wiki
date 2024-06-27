@@ -1,10 +1,10 @@
-## 使用说明 done
+## 使用说明 *done*
 * 静态DLL链接至win-polyfill-override-dll.obj
 * 动态DLL链接至win-polyfill-override-dll.obj
 * 静态EXE链接至win-polyfill-override-exe.obj
 * 动态EXE链接至win-polyfill-override-exe.obj
 
-## 实现 thread_local done
+## 实现 thread_local *done*
 直接在DLL里面通过win-polyfill-override-dll.cpp 实现，这样win-polyfill.dll不需要暴露额外的API
 ## Fls
 Fls 的实现只需在调用的时候响应就够了。无需依赖 thread_local 的分配，直接使用TEB实现，毕竟TEB比thread_local早出现
@@ -17,7 +17,7 @@ win-polyfill-tls.dll 非常小，
 ## Futex(WaitOnAddress,WakeByAddressSingle)
 直接使用PEB实现，确保全局共享
 
-## 地址分配
+## 地址分配 *done*
 
 目前只考虑 <10.0 的情况
 
