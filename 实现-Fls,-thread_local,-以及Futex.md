@@ -13,6 +13,7 @@ XP 可以接用 exe 的 TLS-Callback(加载win-polyfill-tls.dll)来实现Fls Cal
 win-polyfill-tls.dll 非常小，
 
 * TODO: 内存加载DLL还有些问题
+* 考虑使用枷锁的实现，更安全，目前的 Double Linked List 不一定安全
 
 ## Futex(WaitOnAddress,WakeByAddressSingle) *TODO*
 直接使用PEB实现，确保全局共享
