@@ -63,7 +63,9 @@ https://www.gaijin.at/en/infos/windows-version-numbers
 | Windows 11, Version 23H2                              | 10.0    | 22631         |              | 2023-10-31   |
 
 
+
 https://github.com/fafalone/MemListMgr/blob/8b27ebd1a1df165035fe0b418237eb52625134bb/modMemListMgr.twin#L368
+
 
 ```
             ElseIf dwBuild >= 26100 Then: ntddi = NTDDI_WIN11_GE
