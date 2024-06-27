@@ -14,6 +14,8 @@ XP 可以接用 exe 的 TLS-Callback来实现Fls Cakkback调用
 ## Futex(WaitOnAddress,WakeByAddressSingle)
 直接使用PEB实现，确保全局共享
 
+## 地址分配
+
 目前只考虑 <10.0 的情况
 
 * PEB < Win 10.0.0 (x86/x64)
