@@ -61,3 +61,27 @@ https://www.gaijin.at/en/infos/windows-version-numbers
 | Windows 10, Version 22H2                              | 10.0    | 19045         |              | 2022-10-18   |
 | Windows Server, Version 23H2                          | 10.0    | 25398         |              | 2023-10-24   |
 | Windows 11, Version 23H2                              | 10.0    | 22631         |              | 2023-10-31   |
+
+
+https://github.com/fafalone/MemListMgr/blob/8b27ebd1a1df165035fe0b418237eb52625134bb/modMemListMgr.twin#L368
+
+```
+            ElseIf dwBuild >= 26100 Then: ntddi = NTDDI_WIN11_GE
+            ElseIf dwBuild >= 25346 Then: ntddi = NTDDI_WIN11_ZN
+            ElseIf dwBuild >= 22631 Then: ntddi = NTDDI_WIN11_CU
+            ElseIf dwBuild >= 22621 Then: ntddi = NTDDI_WIN11_NI
+            ElseIf dwBuild >= 22000 Then: ntddi = NTDDI_WIN11
+            ElseIf dwBuild >= 19045 Then: ntddi = NTDDI_WIN10_CU
+            ElseIf dwBuild >= 19044 Then: ntddi = NTDDI_WIN10_CO
+            ElseIf dwBuild >= 19043 Then: ntddi = NTDDI_WIN10_FE
+            ElseIf dwBuild >= 19042 Then: ntddi = NTDDI_WIN10_MN
+            ElseIf dwBuild >= 19041 Then: ntddi = NTDDI_WIN10_VB
+            ElseIf dwBuild >= 18362 Then: ntddi = NTDDI_WIN10_19H1
+            ElseIf dwBuild >= 17763 Then: ntddi = NTDDI_WIN10_RS5
+            ElseIf dwBuild >= 17134 Then: ntddi = NTDDI_WIN10_RS4
+            ElseIf dwBuild >= 16299 Then: ntddi = NTDDI_WIN10_RS3
+            ElseIf dwBuild >= 15063 Then: ntddi = NTDDI_WIN10_RS2
+            ElseIf dwBuild >= 14393 Then: ntddi = NTDDI_WIN10_RS1
+            ElseIf dwBuild >= 10586 Then: ntddi = NTDDI_WIN10_TH2
+            ElseIf dwBuild >= 10240 Then: ntddi = NTDDI_WINTHRESHOLD
+```
