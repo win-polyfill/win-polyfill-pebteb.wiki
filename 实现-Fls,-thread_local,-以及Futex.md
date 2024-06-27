@@ -1,5 +1,5 @@
 ## 使用说明
-* 静态DLL链接至win-polyfill-override-exe.obj
+* 静态DLL链接至win-polyfill-override-dll.obj
 * 动态DLL链接至win-polyfill-override-dll.obj
 * 静态EXE链接至win-polyfill-override-exe.obj
 * 动态EXE链接至win-polyfill-override-exe.obj
