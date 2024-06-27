@@ -30,10 +30,12 @@ win-polyfill-tls.dll 非常小，
   * 6.0尾部是0x0FF8+8
   * 6.1-6.3尾部是0x0FE4+4
 
-* TEB > Win 10.0.0 (x86)
-  * TEB 使用 ThreadLocalStoragePointer[0]
-  * TODO: 这个是错误的
+* TEB = Win 10.0.0 (x86)
+  * 使用 AddressOf(TxFsContext) - 0x0008
+* TEB >= Win 11
+  * TEB 超过4KB, 使用0x1FF0
 
+   https://www.vergiliusproject.com/kernels/x64/windows-11/21h2/_TEB32
 
 * TEB any version (x64)
   * TEB 使用offset 0x1FF0;
