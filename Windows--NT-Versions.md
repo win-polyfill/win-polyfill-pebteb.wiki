@@ -59,9 +59,9 @@ https://www.gaijin.at/en/infos/windows-version-numbers
 | Windows Server 2022, Version 21H2                     | 10.0    | 20348         |              | NTDDI_WIN10_CO   | 2021-08-18   |
 | Windows 11, Version 21H2                              | 10.0    | 22000         |              | NTDDI_WIN10_CO   | 2021-10-04   |
 | Windows 11, Version 22H2                              | 10.0    | 22621         |              | NTDDI_WIN10_NI   | 2022-09-20   |
-| Windows 11, Version 23H2                              | 10.0    | 22631         |              | NTDDI_WIN10_NI   | 2023-10-31   |
+| Windows 11, Version 23H2                              | 10.0    | 22631         |              | NTDDI_WIN10_CU   | 2023-10-31   |
 | Windows Server, Version 23H2                          | 10.0    | 25398         |              | NTDDI_WIN11_ZN   | 2023-10-24   |
-| Windows 11, version 24H2                              | 10.0    | 26100         |              | NTDDI_WIN11_GE   | 2023-10-24   |
+| Windows 11, version 24H2                              | 10.0    | 26100         |              | NTDDI_WIN11_GA   | 2023-10-24   |
 
 
 
