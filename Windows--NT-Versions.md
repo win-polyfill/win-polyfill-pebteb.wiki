@@ -59,7 +59,7 @@ https://www.gaijin.at/en/infos/windows-version-numbers
 | Windows Server 2022, Version 21H2                     | 10.0    | 20348         |              | NTDDI_WIN10_CO   | 2021-08-18   |
 | Windows 11, Version 21H2                              | 10.0    | 22000         |              | NTDDI_WIN10_CO   | 2021-10-04   |
 | Windows 11, Version 22H2                              | 10.0    | 22621         |              | NTDDI_WIN10_NI   | 2022-09-20   |
-| Windows 11, Version 23H2                              | 10.0    | 22631         |              | NTDDI_WIN11_CU   | 2023-10-31   |
+| Windows 11, Version 23H2                              | 10.0    | 22631         |              | NTDDI_WIN10_NI   | 2023-10-31   |
 | Windows Server, Version 23H2                          | 10.0    | 25398         |              | NTDDI_WIN11_ZN   | 2023-10-24   |
 | Windows 11, version 24H2                              | 10.0    | 26100         |              | NTDDI_WIN11_GE   | 2023-10-24   |
 
@@ -70,12 +70,12 @@ https://github.com/fafalone/MemListMgr/blob/8b27ebd1a1df165035fe0b418237eb526251
 
 ```
             ElseIf dwBuild >= 26100 Then: ntddi = NTDDI_WIN11_GE
-            ElseIf dwBuild >= 25346 Then: ntddi = NTDDI_WIN11_GA
-            ElseIf dwBuild >= 22631 Then: ntddi = NTDDI_WIN10_CU
-            ElseIf dwBuild >= 22621 Then: ntddi = NTDDI_WIN10_NI
-            ElseIf dwBuild >= 22000 Then: ntddi = NTDDI_WIN10_CO
-            ElseIf dwBuild >= 19045 Then: ntddi = NTDDI_WIN10_FE
-            ElseIf dwBuild >= 19044 Then: ntddi = NTDDI_WIN10_FE
+            ElseIf dwBuild >= 25346 Then: ntddi = NTDDI_WIN11_ZN
+            ElseIf dwBuild >= 22631 Then: ntddi = NTDDI_WIN11_CU
+            ElseIf dwBuild >= 22621 Then: ntddi = NTDDI_WIN11_NI
+            ElseIf dwBuild >= 22000 Then: ntddi = NTDDI_WIN11
+            ElseIf dwBuild >= 19045 Then: ntddi = NTDDI_WIN10_CU
+            ElseIf dwBuild >= 19044 Then: ntddi = NTDDI_WIN10_CO
             ElseIf dwBuild >= 19043 Then: ntddi = NTDDI_WIN10_FE
             ElseIf dwBuild >= 19042 Then: ntddi = NTDDI_WIN10_MN
             ElseIf dwBuild >= 19041 Then: ntddi = NTDDI_WIN10_VB
