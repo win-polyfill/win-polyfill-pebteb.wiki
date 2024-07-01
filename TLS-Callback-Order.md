@@ -1,11 +1,11 @@
-InLoadOrderModuleList: for DLL_THREAD_ATTACH
+* InLoadOrderModuleList: for DLL_THREAD_ATTACH
 exe -> TlsFix -> FlsFix -> normal dlls
-InInitializationOrderModuleList:
+* InInitializationOrderModuleList:
 ntdll.dll -> TlsFix -> normal dlls -> FlsFix
 
 
-DLL_THREAD_ATTACH order
+* DLL_THREAD_ATTACH order
 TlsFix -> FlsFix -> normal dlls -> exe
 
-DLL_THREAD_DETACH order
+* DLL_THREAD_DETACH order
 FlsFix -> normal dlls  -> TlsFix -> exe
