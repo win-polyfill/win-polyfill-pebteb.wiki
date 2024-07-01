@@ -1,6 +1,6 @@
 * InLoadOrderModuleList: for DLL_THREAD_ATTACH
 
-`exe -> TlsFix -> FlsFix -> normal dlls`
+  `exe -> TlsFix -> FlsFix -> normal dlls`
 
 * InInitializationOrderModuleList:
 
